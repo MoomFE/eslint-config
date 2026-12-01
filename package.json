@@ -1,7 +1,7 @@
 {
   "name": "@moomfe/eslint-config",
   "version": "3.9.0",
-  "packageManager": "pnpm@12.16.1",
+  "packageManager": "pnpm@12.25.1",
   "description": "MoomFE ESLint config presets",
   "author": "Wei Zhang <https://github.com/Zhang-Wei-666>",
   "license": "MIT",
@@ -45,8 +45,8 @@
   "devDependencies": {
     "@types/fs-extra": "^11.0.4",
     "fs-extra": "^11.4.1",
-    "lint-staged": "^17.6.0",
-    "pnpm": "^12.16.1",
+    "lint-staged": "^17.6.3",
+    "pnpm": "^12.25.1",
     "simple-git-hooks": "^2.14.0",
     "tsx": "^4.23.15",
     "vite": "^8.3.5",
